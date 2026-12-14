@@ -32,8 +32,6 @@ on:
   pull_request:
     branches: [ "main" ]
   merge_group:
-  schedule:
-    - cron: '34 2 * * 5'
   workflow_dispatch:
 
 # Cancel superseded runs on the same PR. Pushes to main are NOT

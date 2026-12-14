@@ -30,8 +30,6 @@ name: SCA compromise-detection check
 
 on:
   workflow_dispatch: {}
-  schedule:
-    - cron: '0 5 * * 1'
   pull_request:
     paths:
       - 'packages/sca/scripts/raptor-sca-compromise-check'

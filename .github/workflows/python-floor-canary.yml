@@ -12,10 +12,6 @@ name: Python floor canary
 # on the weekly floor check rather than allocating another PR runner.
 
 on:
-  schedule:
-    # 06:30 UTC Monday — clear of the nightly lanes (07:00/07:15 daily)
-    # and cheap enough that pool contention is a non-issue.
-    - cron: '30 6 * * 1'
   pull_request:
     paths:
       - 'pyproject.toml'

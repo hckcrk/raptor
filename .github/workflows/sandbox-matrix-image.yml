@@ -66,11 +66,6 @@ on:
       - 'core/sandbox/scripts/feature-matrix/run-matrix.sh'
       - '.github/workflows/sandbox-matrix-image.yml'
   workflow_dispatch:
-  schedule:
-    # Weekly rebuild (Wed 04:00 UTC) so the ubuntu:24.04 base picks up
-    # security patches even when the inputs don't change. One hour
-    # after ci-deps-image.yml's cron (03:00), clear of the nightlies.
-    - cron: '0 4 * * 3'
 
 concurrency:
   group: ${{ github.workflow }}

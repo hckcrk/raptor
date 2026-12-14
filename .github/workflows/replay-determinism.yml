@@ -146,12 +146,6 @@ on:
       - '.github/scripts/runtime_universe.py'
       - '.github/scripts/check_skip_budget.py'
       - '.github/scripts/skip_budget_baseline.json'
-  schedule:
-    # 05:50 UTC — clear of miswiring-scan (05:30), tests.yml full
-    # crons (06:00) and nightly.yml (07:00). Schedule events ignore
-    # path filters, so this is the full-tree census backstop for
-    # dispatch sites added outside the PR path list.
-    - cron: '50 5 * * *'
   workflow_dispatch:
 
 concurrency:

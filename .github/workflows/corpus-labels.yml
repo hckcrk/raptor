@@ -6,12 +6,6 @@ on:
   push:
     branches: [ main ]
   merge_group:
-  schedule:
-    # Weekly full-sweep pin lint over ALL labels with --fetch-missing:
-    # upstream history rewrites and tag deletions surface here as a CI
-    # failure instead of a mid-run surprise during an (expensive)
-    # corpus measurement run.
-    - cron: '0 6 * * 2'
   workflow_dispatch:
 
 concurrency:

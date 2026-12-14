@@ -51,9 +51,6 @@ on:
       - '.github/scripts/check_uv_provenance.py'
       - 'packages/sca/sbom_inventory/uv_provenance.py'
       - '.github/actions/enable-userns/**'
-  schedule:
-    # Refresh mutable base images and apt packages, even without source changes.
-    - cron: '0 2 * * 3'
   workflow_dispatch:
     inputs:
       tag:

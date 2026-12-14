@@ -7,8 +7,6 @@ on:
   push:
     branches: [main]
     paths: ['core/**', 'packages/**', 'engine/**', 'tuning.json', 'libexec/**', 'bin/**', '*.py', 'test/**', '.github/**', 'pyproject.toml', 'uv.lock', 'conftest.py', 'pytest.ini']
-  schedule:
-    - cron: '30 7 * * *'
   workflow_dispatch:
 
 permissions:

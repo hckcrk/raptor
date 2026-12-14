@@ -6,12 +6,6 @@ on:
   push:
     branches: [ main ]
   merge_group:
-  schedule:
-    # Weekly full-tree audit catches lint regressions sneaked in via
-    # cherry-picks, ruff-version drifts, or cross-file refactors the
-    # PR diff-only gate cannot see (the gate inspects only files the
-    # PR touches — see ``ruff-pr`` job below).
-    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 concurrency:

@@ -1,8 +1,6 @@
 name: Refresh Public Suffix List
 
 on:
-  schedule:
-    - cron: '23 7 * * 2'
   workflow_dispatch: {}
   pull_request:
     paths:
